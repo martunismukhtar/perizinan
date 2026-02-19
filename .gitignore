@@ -1,0 +1,43 @@
+# Dependencies
+backend/vendor/
+node_modules/
+
+# Environment files
+backend/.env
+frontend/.env
+
+# Build outputs
+backend/bin/
+backend/dist/
+frontend/dist/
+frontend/build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite
+
+# Temporary files
+tmp/
+temp/
+
+# Docker
+.dockerignore
+
+# Test coverage
+coverage/
+*.coverprofile
